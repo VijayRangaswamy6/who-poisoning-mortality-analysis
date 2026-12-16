@@ -1,0 +1,186 @@
+Country_code,Female_rate,Male_rate,WHO_region,Country,Cluster
+AFG,1.0,4.0,EMR,Afghanistan,2
+AGO,0.8,1.5,AFR,Angola,1
+ALB,0.2,0.4,EUR,Albania,1
+ARE,0.3,0.4,EMR,United Arab Emirates,1
+ARG,0.2,0.3,AMR,Argentina,1
+ARM,0.5,1.0,EUR,Armenia,1
+ATG,0.0,1.0,AMR,Antigua and Barbuda,1
+AUS,0.1,0.1,WPR,Australia,1
+AUT,0.2,0.2,EUR,Austria,1
+AZE,0.4,1.1,EUR,Azerbaijan,1
+BDI,2.3,3.3,AFR,Burundi,2
+BEL,0.4,0.5,EUR,Belgium,1
+BEN,0.6,1.5,AFR,Benin,1
+BFA,1.2,2.0,AFR,Burkina Faso,1
+BGD,0.7,2.3,SEAR,Bangladesh,1
+BGR,0.2,0.7,EUR,Bulgaria,1
+BHR,0.2,0.1,EMR,Bahrain,1
+BHS,0.1,0.2,AMR,Bahamas,1
+BIH,1.4,2.1,EUR,Bosnia and Herzegovina,2
+BLR,0.8,2.9,EUR,Belarus,1
+BLZ,0.3,0.5,AMR,Belize,1
+BOL,0.4,1.0,AMR,Bolivia (Plurinational State of),1
+BRA,0.1,0.2,AMR,Brazil,1
+BRB,0.1,0.1,AMR,Barbados,1
+BRN,0.0,0.0,WPR,Brunei Darussalam,1
+BTN,0.2,0.4,SEAR,Bhutan,1
+BWA,0.9,1.1,AFR,Botswana,1
+CAF,1.6,2.1,AFR,Central African Republic,2
+CAN,0.3,0.6,AMR,Canada,1
+CHE,0.1,0.1,EUR,Switzerland,1
+CHL,0.3,0.6,AMR,Chile,1
+CHN,1.4,2.2,WPR,China,2
+CIV,0.7,1.8,AFR,Cote d'Ivoire,1
+CMR,0.9,1.8,AFR,Cameroon,1
+COD,1.3,1.7,AFR,Democratic Republic of the Congo,1
+COG,0.6,1.1,AFR,Congo,1
+COL,0.1,0.4,AMR,Colombia,1
+COM,0.7,1.2,AFR,Comoros,1
+CPV,0.1,0.8,AFR,Cabo Verde,1
+CRI,0.2,0.6,AMR,Costa Rica,1
+CUB,0.1,0.1,AMR,Cuba,1
+CYP,0.0,0.0,EUR,Cyprus,1
+CZE,0.3,0.4,EUR,Czechia,1
+DEU,0.3,0.6,EUR,Germany,1
+DJI,1.3,1.3,EMR,Djibouti,1
+DNK,0.1,0.2,EUR,Denmark,1
+DOM,0.1,0.2,AMR,Dominican Republic,1
+DZA,0.4,0.9,AFR,Algeria,1
+ECU,0.3,1.3,AMR,Ecuador,1
+EGY,0.3,0.3,EMR,Egypt,1
+ERI,2.3,3.2,AFR,Eritrea,2
+ESP,0.2,0.5,EUR,Spain,1
+EST,0.0,1.5,EUR,Estonia,1
+ETH,1.4,2.3,AFR,Ethiopia,2
+FIN,0.3,1.0,EUR,Finland,1
+FJI,0.1,0.4,WPR,Fiji,1
+FRA,0.3,0.5,EUR,France,1
+FSM,0.0,0.2,WPR,Micronesia (Federated States of),1
+GAB,0.5,1.3,AFR,Gabon,1
+GBR,0.2,0.4,EUR,United Kingdom of Great Britain and Northern Ireland,1
+GEO,0.3,1.0,EUR,Georgia,1
+GHA,0.6,1.3,AFR,Ghana,1
+GIN,0.9,1.7,AFR,Guinea,1
+GMB,0.4,1.1,AFR,Gambia,1
+GNB,0.8,2.0,AFR,Guinea-Bissau,1
+GNQ,1.1,1.4,AFR,Equatorial Guinea,1
+GRC,0.1,0.1,EUR,Greece,1
+GRD,0.0,0.0,AMR,Grenada,1
+GTM,0.5,1.7,AMR,Guatemala,1
+GUY,0.3,0.3,AMR,Guyana,1
+HND,0.8,0.9,AMR,Honduras,1
+HRV,0.2,0.5,EUR,Croatia,1
+HTI,0.4,0.7,AMR,Haiti,1
+HUN,0.3,0.6,EUR,Hungary,1
+IDN,0.1,1.3,WPR,Indonesia,1
+IND,0.3,0.9,SEAR,India,1
+IRL,0.3,0.4,EUR,Ireland,1
+IRN,0.3,1.1,EMR,Iran (Islamic Republic of),1
+IRQ,0.2,0.3,EMR,Iraq,1
+ISL,0.0,0.4,EUR,Iceland,1
+ISR,0.1,0.1,EUR,Israel,1
+ITA,0.2,0.3,EUR,Italy,1
+JAM,0.1,0.1,AMR,Jamaica,1
+JOR,0.3,0.3,EMR,Jordan,1
+JPN,0.1,0.3,WPR,Japan,1
+KAZ,0.8,2.5,EUR,Kazakhstan,1
+KEN,1.3,3.3,AFR,Kenya,2
+KGZ,0.3,0.7,EUR,Kyrgyzstan,1
+KHM,0.2,0.8,WPR,Cambodia,1
+KIR,1.3,3.6,WPR,Kiribati,2
+KOR,0.1,0.3,WPR,Republic of Korea,1
+KWT,0.2,0.3,EMR,Kuwait,1
+LAO,0.2,0.8,WPR,Lao People's Democratic Republic,1
+LBN,0.2,0.4,EMR,Lebanon,1
+LBR,0.7,1.5,AFR,Liberia,1
+LBY,0.9,1.8,EMR,Libya,1
+LCA,0.2,0.2,AMR,Saint Lucia,1
+LKA,0.1,0.4,SEAR,Sri Lanka,1
+LSO,2.3,4.6,AFR,Lesotho,2
+LTU,0.4,1.9,EUR,Lithuania,1
+LUX,0.4,0.2,EUR,Luxembourg,1
+LVA,0.5,2.5,EUR,Latvia,1
+MAR,0.9,1.6,EMR,Morocco,1
+MDA,3.1,7.2,EUR,Republic of Moldova,2
+MDG,1.8,2.7,AFR,Madagascar,2
+MDV,0.0,0.2,SEAR,Maldives,1
+MEX,0.4,0.6,AMR,Mexico,1
+MKD,0.5,0.5,EUR,North Macedonia,1
+MLI,0.8,1.4,AFR,Mali,1
+MLT,0.0,0.1,EUR,Malta,1
+MMR,0.7,1.6,SEAR,Myanmar,1
+MNE,0.4,0.6,EUR,Montenegro,1
+MNG,1.3,3.9,WPR,Mongolia,2
+MOZ,0.9,1.8,AFR,Mozambique,1
+MRT,0.4,0.9,AFR,Mauritania,1
+MUS,0.6,2.4,AFR,Mauritius,1
+MWI,0.6,2.0,AFR,Malawi,1
+MYS,0.3,1.0,WPR,Malaysia,1
+NAM,0.6,1.9,AFR,Namibia,1
+NER,1.2,2.2,AFR,Niger,1
+NGA,0.8,1.6,AFR,Nigeria,1
+NIC,0.1,0.4,AMR,Nicaragua,1
+NLD,0.1,0.1,EUR,Netherlands (Kingdom of the),1
+NOR,0.3,0.4,EUR,Norway,1
+NPL,2.2,2.3,SEAR,Nepal,2
+NZL,0.2,0.2,WPR,New Zealand,1
+OMN,0.0,0.0,EMR,Oman,1
+PAK,0.1,0.3,EMR,Pakistan,1
+PAN,0.3,0.5,AMR,Panama,1
+PER,0.5,1.4,AMR,Peru,1
+PHL,0.2,0.4,WPR,Philippines,1
+PNG,0.0,0.8,WPR,Papua New Guinea,1
+POL,0.4,1.2,EUR,Poland,1
+PRI,0.0,0.3,AMR,Puerto Rico,1
+PRK,1.1,1.6,SEAR,Democratic People's Republic of Korea,1
+PRT,0.2,0.5,EUR,Portugal,1
+PRY,0.2,0.4,AMR,Paraguay,1
+PSE,0.7,0.5,EMR,"occupied Palestinian territory, including east Jerusalem",1
+QAT,0.2,0.1,EMR,Qatar,1
+ROU,1.1,2.0,EUR,Romania,1
+RUS,1.4,5.6,EUR,Russian Federation,2
+RWA,1.5,3.0,AFR,Rwanda,2
+SAU,0.1,0.3,EMR,Saudi Arabia,1
+SDN,1.0,1.7,EMR,Sudan,1
+SEN,0.6,1.5,AFR,Senegal,1
+SGP,0.0,0.1,WPR,Singapore,1
+SLB,0.0,0.9,WPR,Solomon Islands,1
+SLE,1.4,2.0,AFR,Sierra Leone,2
+SLV,0.6,2.7,AMR,El Salvador,1
+SOM,2.6,3.9,EMR,Somalia,2
+SRB,0.2,0.3,EUR,Serbia,1
+SSD,1.6,2.8,AFR,South Sudan,2
+STP,0.0,1.0,AFR,Sao Tome and Principe,1
+SUR,0.3,0.3,AMR,Suriname,1
+SVK,0.5,0.8,EUR,Slovakia,1
+SVN,0.2,0.3,EUR,Slovenia,1
+SWE,0.0,0.2,EUR,Sweden,1
+SWZ,2.2,3.8,AFR,Eswatini,2
+SYC,0.2,0.3,AFR,Seychelles,1
+SYR,0.2,0.4,EMR,Syrian Arab Republic,1
+TCD,1.0,1.9,AFR,Chad,1
+TGO,0.5,1.4,AFR,Togo,1
+THA,0.1,0.5,SEAR,Thailand,1
+TJK,0.2,0.3,EUR,Tajikistan,1
+TKM,0.3,0.5,EUR,Turkmenistan,1
+TLS,0.3,0.6,SEAR,Timor-Leste,1
+TON,0.6,1.3,WPR,Tonga,1
+TTO,0.5,1.1,AMR,Trinidad and Tobago,1
+TUN,0.4,0.6,EMR,Tunisia,1
+TUR,0.4,0.6,EUR,Türkiye,1
+TZA,0.7,1.4,AFR,United Republic of Tanzania,1
+UGA,0.9,1.8,AFR,Uganda,1
+UKR,0.8,3.8,EUR,Ukraine,2
+URY,0.2,0.5,AMR,Uruguay,1
+USA,0.3,0.6,AMR,United States of America,1
+UZB,0.3,0.6,EUR,Uzbekistan,1
+VCT,2.1,5.4,AMR,Saint Vincent and the Grenadines,2
+VEN,0.2,1.1,AMR,Venezuela (Bolivarian Republic of),1
+VNM,0.2,2.3,WPR,Viet Nam,1
+VUT,0.0,0.8,WPR,Vanuatu,1
+WSM,0.0,0.4,WPR,Samoa,1
+YEM,0.8,2.4,EMR,Yemen,1
+ZAF,1.5,2.1,AFR,South Africa,2
+ZMB,0.6,1.6,AFR,Zambia,1
+ZWE,0.6,1.5,AFR,Zimbabwe,1

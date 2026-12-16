@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unintentional poisoning mortality | Vijay Rangaswamy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#19212f;color:#f4f5fc;font:15px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;--muted:#b9c7d9;--line:#bed0ef29;--r:#39e4ff;--w:#ffac45;--spread:#cebaff;--panel:#263146;--result:#ffc6e4;--ice:#91d8ff;color-scheme:dark}
+button,select{font:inherit;color:inherit;cursor:pointer;background:none;border:0}button:hover,select:hover{color:white;background:#ffffff0e}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.mast,.brand,.controls,.seg,.head,.legend,.inspect,.foot,.topline{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+
+main{display:grid;grid-template-columns:minmax(0,1fr)}article{container-type:inline-size;min-width:0;background:radial-gradient(ellipse at 7% 0%,#44668b4f,transparent 58%),radial-gradient(ellipse at 96% 85%,#63579828,transparent 56%),linear-gradient(140deg,#293448,#1d2535 85%)}article[hidden]{display:none}main article{min-height:100vh}
+
+.wrap{max-width:1320px;margin:auto;padding:0 clamp(16px,4cqw,54px) 24px}
+.mast,.head,.foot,.topline{justify-content:space-between}.mast{padding:16px 0;border-bottom:1px solid var(--line)}.brand{font-weight:600;font-size:14px}.vr{border:1px solid #91d8ff80;color:var(--ice);font:italic 18px Georgia;border-radius:50%;padding:9px;letter-spacing:-1px}
+small,.badge,.kicker,.cap{font:600 12px/1.4 "Segoe UI",sans-serif;letter-spacing:1.15px;text-transform:uppercase;color:var(--muted)}.badge{color:var(--ice);padding:8px 0}.kicker{color:var(--ice)}
+.topline{padding:24px 0;gap:16px}h1,h2,p{margin:0}h1{font:400 clamp(32px,4.1cqw,56px)/1.1 Georgia,serif;letter-spacing:-.045em;margin-top:6px}h2{font-size:18px;line-height:1.3;font-weight:600;letter-spacing:-.025em}
+.controls{gap:8px}select,.seg{background:#16213180;border:1px solid #a5bbdb44;border-radius:10px;font-size:14px;padding:9px 11px;max-width:100%}option{background:#202a3b}.seg{gap:1px;padding:3px}.seg button{padding:6px 12px}
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,27%);grid-template-areas:"metrics metrics" "chart model";border:1px solid var(--line);border-radius:19px;background:#d0dfff05;overflow:hidden;box-shadow:0 16px 48px #0d172425}
+.metrics{grid-area:metrics;display:grid;grid-template-columns:repeat(4,1fr);padding:20px 0;border-bottom:1px solid var(--line)}.metric{padding:0 clamp(14px,2.2cqw,32px);min-width:0}.metric+.metric{border-left:1px solid var(--line)}.metric b{display:block;font-size:clamp(23px,2.4cqw,34px);font-weight:500;letter-spacing:-.045em}.metric:nth-child(1) b{color:var(--r)}.metric:nth-child(2) b{color:var(--w)}.metric:nth-child(3) b{color:var(--spread)}.metric svg{display:none}
+.plot,.insight{padding:clamp(16px,2.2cqw,32px);min-width:0}.plot{grid-area:chart}.insight{grid-area:model;border-left:1px solid var(--line);background:linear-gradient(160deg,#91d8ff0c,#8b84fb08)}.insight select{width:100%;margin:14px 0 0}.legend,.inspect,.foot,.meta,.moves-label{color:var(--muted);font-size:13px}.legend{margin:10px 0;gap:15px}.legend i{display:inline-block;width:20px;border-top:3px solid;vertical-align:middle;margin-right:7px}.legend .second{border-top-style:dashed}.graph{display:block;width:100%;touch-action:pan-y;cursor:crosshair}.graph text{font:12px "Segoe UI",sans-serif;fill:var(--muted)}.graph polyline{stroke-width:2.8;stroke-linecap:round;filter:drop-shadow(0 1px 1px #101725)}.graph polyline:nth-of-type(2){stroke-dasharray:8 6}
+input{display:block;width:100%;margin:9px 0 16px;accent-color:var(--ice);cursor:pointer}
+.inspect{gap:5px 10px;border-top:1px solid var(--line);padding-top:14px}.inspect b{font-size:16px;color:var(--ice)}.moves-label{margin-left:auto}
+.moves{display:grid;width:100%;grid-template-columns:repeat(3,1fr);margin-top:5px;gap:6px}.moves span{display:flex;gap:3px 8px;align-items:baseline;flex-wrap:wrap}.moves strong{color:white;font-size:16px}.moves em{font:600 13px "Segoe UI",sans-serif}.up{color:#65efae}.down{color:#ff8896}
+.est{color:var(--result);font:400 clamp(42px,4.3cqw,60px)/1.1 Georgia,serif;white-space:nowrap;letter-spacing:-.035em;margin:22px 0 10px}.finding p{margin:0 0 17px}.meta{border-top:1px solid var(--line);padding-top:15px}.meta p{margin:12px 0 0}.foot{padding-top:17px;font-size:13px}
+
+.explorer .board{grid-template-areas:"metrics chart" "model model";grid-template-columns:215px minmax(0,1fr);background:#1420313d}.explorer .metrics{grid-template-columns:1fr;align-content:space-around;border-bottom:none;border-right:1px solid var(--line);padding:0 20px}.explorer .metric{padding:12px 0}.explorer .metric+.metric{border-left:none;border-top:1px solid var(--line)}.explorer .metric svg{display:block;width:100%;height:22px}.explorer h1{font:600 clamp(30px,3.4cqw,46px)/1.15 "Segoe UI",sans-serif;letter-spacing:-.045em}.explorer .insight{border:0;border-top:1px solid var(--line);display:grid;grid-template-columns:180px 1fr;align-items:center;gap:22px}.explorer .finding{display:grid;grid-template-columns:auto minmax(135px,1fr) minmax(142px,1fr) 1.3fr;align-items:center;gap:18px}.explorer .est,.explorer .finding p{margin:0}.explorer .meta{padding:0;border:0}.explorer .meta p{margin-top:6px}
+@container(max-width:1120px){.explorer .finding{grid-template-columns:auto 1fr}.explorer .meta p{display:block}.moves span{display:grid}.topline{padding:18px 0}}
+@container(max-width:820px){
+.explorer .board{grid-template-columns:minmax(0,1fr);grid-template-areas:"metrics" "chart" "model"}
+.explorer .board{grid-template-areas:"chart" "metrics" "model"}
+.explorer .insight{display:block;border:0;border-top:1px solid var(--line)}
+.explorer .metrics{grid-template-columns:repeat(4,1fr);border-right:0;border-top:1px solid var(--line);padding:14px 0}.explorer .metric{padding:0 12px}.explorer .metric+.metric{border-top:0;border-left:1px solid var(--line)}
+.choice{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.choice select{width:auto;margin:0}.explorer .finding,.finding{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px;padding-top:12px}.est,.finding p,.meta p{margin:0}.meta,.explorer .meta{border:0;padding:0}}
+@container(max-width:590px){.metrics,.explorer .metrics{grid-template-columns:1fr 1fr;row-gap:12px;padding:13px 0}.metrics .metric:nth-child(3){border-left:0}.metric small{font-size:12px}.explorer .metric svg{height:15px}.explorer .metrics .metric:nth-child(3){border-left:0}.moves-label{margin-left:0;width:100%}.explorer .finding,.finding{display:block}.finding p,.meta p,.explorer .finding p{margin:8px 0}.brand{font-size:14px;gap:7px}.vr{font-size:15px;padding:7px}.badge{font-size:12px;letter-spacing:.8px}.legend{gap:8px}.controls{width:100%}.controls select{flex:1}.foot{gap:3px}.choice select{max-width:100%}.moves strong{font-size:14px}.moves em{font-size:13px}.moves span{gap:2px}.mast{gap:4px}.meta{font-size:13px}}
+
+
+.badge{border:1px solid var(--line);border-radius:8px;padding:8px 12px;letter-spacing:1px}
+.metric svg{opacity:.9}.graph{user-select:none}
+@media print{body{print-color-adjust:exact}article{break-inside:avoid}.badge{display:none}}
+.seg button{border-radius:7px;color:var(--muted);font-weight:600;font-size:13px}
+.seg button[aria-pressed=true]{background:var(--ice);color:#13273a}
+.explorer .finding>*{min-width:0}
+.explorer .finding>p{line-height:1.55}
+.explorer .meta{line-height:1.55}
+.explorer .metric small{letter-spacing:.85px}
+@container(max-width:820px){.controls select,.choice select{font-size:16px;min-width:0}.controls{max-width:100%}}
+@container(max-width:390px){.moves strong{font-size:14px}.moves span{min-width:0}.explorer .metric small{letter-spacing:0}.controls select{padding-inline:5px}.controls .market{flex:1.45}}
+.explorer .metric b{color:#f4f5fc}.explorer .metric:nth-child(2) b{color:var(--r)}.explorer .metric:nth-child(3) b{color:var(--w)}.explorer .metric:nth-child(4) b{color:var(--spread)}
+.explorer .finding{grid-template-columns:auto minmax(140px,1fr) 1.5fr}.controls select{max-width:230px}.inspect{line-height:1.65}.inspect b{color:var(--result)}.graph circle{cursor:pointer}.legend{font-size:14px}.foot a{color:var(--ice)}.plot select{width:min(100%,230px)}.graph{cursor:default}
+@container(max-width:820px){.explorer .finding{display:block}.finding>*{margin:8px 0!important}.controls select{max-width:100%}}
+</style><main><article class="explorer"><div class="wrap">
+<div class="mast"><div class="brand"><span class="vr">VR</span>Vijay Rangaswamy</div><button class="badge" id="reset">Reset view</button></div>
+<div class="topline"><div><div class="kicker">WHO · SDG 3.9.3 · 2023</div><h1>Unintentional poisoning mortality</h1></div>
+<div class="controls"><select id="region" aria-label="WHO region"></select></div></div>
+<div class="board"><div class="metrics" id="stats"></div>
+<section class="plot"><div class="head"><h2>Country profiles</h2><select id="country" aria-label="Select country"></select></div>
+<div class="legend"><span style="color:var(--r)">● Group 1</span><span style="color:var(--w)">▲ Group 2</span>Deaths per 100,000 · Select a point or country</div>
+<svg class="graph" id="chart" role="img" aria-label="Country rates, female on the horizontal axis and male on the vertical axis"></svg>
+<div class="inspect" id="detail" aria-live="polite"></div></section>
+<section class="insight"><div class="choice"><h2>Predicting region</h2><select id="split" aria-label="Evaluation method"><option value="holdout">Holdout</option><option value="fold-">Five folds</option><option value="grouped-">Grouped folds</option></select></div><div class="finding" id="result" aria-live="polite"></div></section></div>
+<div class="foot"><span>Adapted from <a href="https://data.who.int/indicators/i/55CF708/84FD3DE">WHO SDGPOISON</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Independent analysis, no WHO endorsement</span><span>Means weight countries equally. Overlapping points share rates.</span></div>
+</div></article></main>
+<script>
+const rows=__ROWS__, scores=__METRICS__, $=id=>document.getElementById(id);
+const regions={All:'All WHO regions',AFR:'Africa',AMR:'Americas',EMR:'Eastern Mediterranean',EUR:'Europe',SEAR:'South-East Asia',WPR:'Western Pacific'};
+for(const [id,name] of Object.entries(regions))$('region').add(new Option(name,id));
+let shown=[];
+function filter(){
+ shown=rows.filter(d=>$('region').value==='All'||d.WHO_region===$('region').value).sort((a,b)=>a.Country.localeCompare(b.Country));
+ const c=$('country'),old=c.value;c.replaceChildren();
+ for(const d of shown)c.add(new Option(d.Country,d.Country_code));
+ if(shown.some(d=>d.Country_code===old))c.value=old;
+ const mean=k=>(shown.reduce((s,d)=>s+d[k],0)/shown.length).toFixed(2);
+ $('stats').innerHTML=[['Countries',shown.length],['Mean female',mean('Female_rate')],['Mean male',mean('Male_rate')],['In group 2',shown.filter(d=>d.Cluster===2).length]].map(([k,v])=>'<div class="metric"><small>'+k+'</small><b>'+v+'</b></div>').join('');
+ draw()
+}
+function draw(){
+ const chart=$('chart'),w=chart.clientWidth||700,h=w<450?285:340,x=v=>40+v*(w-56)/3.3,y=v=>h-48-v*(h-68)/8;
+ chart.setAttribute('viewBox','0 0 '+w+' '+h);
+ let s='<text x="5" y="13">Male rate</text><text x="'+w/2+'" y="'+(h-5)+'" text-anchor="middle">Female rate</text>';
+ for(let i=0;i<=8;i+=2)s+='<path stroke="var(--line)" d="M40 '+y(i)+'H'+(w-10)+'"/><text x="12" y="'+(y(i)+4)+'">'+i+'</text>';
+ for(let i=0;i<=3;i++)s+='<text text-anchor="middle" x="'+x(i)+'" y="'+(h-28)+'">'+i+'</text>';
+ const active=shown.find(d=>d.Country_code===$('country').value);
+ for(const d of shown){
+ const color=d.Cluster===1?'var(--r)':'var(--w)';
+ s+='<g data-code="'+d.Country_code+'" transform="translate('+x(d.Female_rate)+' '+y(d.Male_rate)+')" fill="'+color+'" opacity=".82" style="cursor:pointer"><title>'+d.Country_code+' · F '+d.Female_rate+' · M '+d.Male_rate+'</title>'+(d.Cluster===1?'<circle r="4"/>':'<path d="M0 -6L6 5H-6Z"/>')+'</g>'}
+ s+='<circle fill="none" stroke="var(--result)" pointer-events="none" stroke-width="2" r="9" cx="'+x(active.Female_rate)+'" cy="'+y(active.Male_rate)+'"/>';
+ chart.innerHTML=s;
+ $('detail').textContent=active.Country+' · '+regions[active.WHO_region]+' · Group '+active.Cluster+' · Female '+active.Female_rate.toFixed(1)+' · Male '+active.Male_rate.toFixed(1)+' per 100,000';
+}
+function model(){
+ const part=$('split').value,avg=name=>{const v=scores.filter(s=>s.model===name&&s.split.startsWith(part));return (100*v.reduce((a,b)=>a+b.accuracy,0)/v.length).toFixed(1)+'%'};
+ $('result').innerHTML='<div class="est">'+avg('Forest')+'</div><p>Random forest accuracy vs '+avg('Majority')+' for the majority baseline.</p><div class="meta">'+(part==='holdout'?'14 of 47 countries correct, versus 13 for the baseline.':part==='fold-'?'Mean accuracy across five stratified splits.':'Mean across five unequal folds. Identical rate pairs stay together.')+' Evaluation covers all regions regardless of the chart filter. The two rates alone are weak predictors.</div>'
+}
+function reset(){$('region').value='All';$('split').value='holdout';filter();$('country').value='IND';draw();model()}
+$('chart').onclick=e=>{const p=e.target.closest('[data-code]');if(p){$('country').value=p.dataset.code;draw()}};
+$('country').onchange=draw;$('region').onchange=filter;$('split').onchange=model;$('reset').onclick=reset;window.onresize=draw;reset()
+</script></html>
